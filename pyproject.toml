@@ -1,0 +1,15 @@
+[project]
+name = "mediaportal"
+version = "1.0.0"
+authors = [
+    { name = "Zachary" }
+]
+description = "A comprehensive media management portal."
+readme = "README.md"
+requires-python = ">=3.8"
+
+[tool.setuptools]
+packages = ["app_config", "shows"]
+
+[project.scripts]
+start = "python entry.py runserver"
